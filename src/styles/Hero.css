@@ -1,0 +1,103 @@
+.hero {
+  display: flex;
+  justify-content: center;
+  background-color: #0d0d0d;
+  padding-top: 8rem; /* adjust this to control top spacing */
+  padding-bottom: 0rem;
+}
+
+.hero-container {
+  background: rgba(255, 255, 255, 0.035); /* lighter bg than body */
+  border-radius: 2rem;
+  padding: 3rem 3rem 3rem;
+  max-width: 900px;
+  width: 90%;
+  text-align: left;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 0rem;
+}
+
+/* 👇 Updated for image-based mail button */
+.hero-actions button {
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  background-color: transparent;
+  color: #eee;
+  padding: 0.6rem 0.8rem;
+  border-radius: 12px;
+  font-size: 0.9rem;
+
+  font-family: "Press Start 2P", sans-serif; /* or any clean UI font */
+  font-size: 1rem;
+  font-weight: 500;
+  backdrop-filter: blur(5px);
+  box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.08);
+  transition: all 0.2s ease;
+  cursor: pointer;
+  margin-bottom: 3.5rem;
+}
+
+.hero-actions button:hover {
+  background-color: rgba(255, 255, 255, 0.07);
+}
+
+.whatsapp-icon {
+  color: #eaeaea; /* same color as other icons */
+  font-size: 26px; /* size similar to .icon-image */
+  image-rendering: pixelated;
+  font-family: "Press Start 2P";
+}
+
+/* 👇 Custom icon-button with image */
+.icon-button {
+  /* padding: 0.6rem 1rem; */
+  /* width: 42px;
+  height: 42px; */
+}
+
+.icon-image {
+  width: 26px;
+  height: 30px;
+  image-rendering: pixelated;
+}
+
+.hero-content {
+  font-family: "IvyPresto Headline Thin", "IvyPresto Headline Thin Placeholder",
+    sans-serif;
+  font-size: 1.8rem;
+  line-height: 1.5;
+  color: #eaeaea;
+}
+
+/* Serif-style Born In... line */
+.ivy-line {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  font-size: 1.9rem;
+  letter-spacing: -0.01em;
+  color: rgb(176, 170, 166); /* soft serif tone */
+}
+
+.ivy-line .italic {
+  font-style: italic;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.subtext {
+  margin-top: 2.5rem;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.hero-doodle {
+  width: 90px;
+  height: auto;
+  image-rendering: pixelated;
+  flex-shrink: 0;
+  position: relative;
+  left: 44rem;
+}

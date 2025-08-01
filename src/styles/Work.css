@@ -1,0 +1,94 @@
+/* Pixel font utility */
+.pixel-font {
+  font-family: "Press Start 2P", cursive;
+}
+
+/* Main section */
+.work-section {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Less wide box */
+.work-box {
+  width: 90%;
+  max-width: 900px;
+  border: 2px dashed rgba(255, 255, 255, 0.1);
+  border-radius: 1rem;
+  padding: 2rem;
+}
+
+/* The + symbol */
+.work-symbol {
+  font-size: 2rem;
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  color: rgb(176, 170, 166);
+}
+
+/* Pixel styled title */
+.work-title {
+  font-size: 1.1rem; /* Reduced size */
+  font-weight: normal;
+
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+  color: rgb(176, 170, 166);
+}
+
+/* Subtitle */
+.work-subtitle {
+  font-size: 0.9rem;
+  margin-bottom: 1.5rem;
+  color: #aaa;
+}
+
+/* Pixel mail button */
+.email-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background-color: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: rgb(176, 170, 166);
+  border-radius: 0.5rem;
+  padding: 0.6rem 1rem;
+  font-size: 0.6rem;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.email-button img {
+  width: 12px;
+  height: 12px;
+}
+
+/* Hero Action */
+.hero-action {
+  width: 90%;
+  max-width: 1000px;
+  margin-left: 6rem;
+}
+
+.project-button {
+  width: 90%;
+  max-width: 1000px;
+  padding: 1rem;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: rgb(176, 170, 166);
+  font-size: 0.9rem;
+  font-family: monospace;
+  border: none;
+  border-radius: 0.75rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.project-button .arrow {
+  font-size: 1rem;
+}

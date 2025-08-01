@@ -1,0 +1,50 @@
+/* index.css */
+/* Reset & Base Styles */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: "Helvetica Neue", sans-serif;
+  background-color: #0d0d0d; /* Pure black base */
+  color: #f0f0f0; /* Light grey text for contrast */
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Section Layout */
+section {
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  padding: 6rem 1rem;
+}
+
+/* Link Styles */
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ffffff;
+}
+
+/* Buttons */
+button {
+  cursor: pointer;
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  opacity: 0.8;
+}
